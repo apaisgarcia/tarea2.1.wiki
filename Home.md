@@ -83,17 +83,9 @@ _Tambien se puede borrar la rama, yo en este caso no lo voy a hacer._ (pero ahí
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95559953-d68d2800-0a18-11eb-951d-bed521965dc2.png)
 
-A la hora de unir las ramas me pide que confirme que todo está bien y me sale un mensaje de Pull requests
 
-![imagen](https://user-images.githubusercontent.com/71660964/95564478-2838b100-0a1f-11eb-9e43-f562ac21a569.png)
 
-Reviso los cambios y añado, hago un merge desde la interfaz (Se comprueba que no exista conflicto entre la rama devel y master)
 
-![imagen](https://user-images.githubusercontent.com/71660964/95564870-ad23ca80-0a1f-11eb-8ac5-051737689e06.png)
-
-Aquí se pueden ver los cambios en la rama master
-
-![imagen](https://user-images.githubusercontent.com/71660964/95565153-0db30780-0a20-11eb-83f8-83bf6d26f44c.png)
 
 ## Diferentes situaciones " git merge "
 
