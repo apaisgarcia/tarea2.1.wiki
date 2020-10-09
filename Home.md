@@ -127,5 +127,11 @@ $ git log --all --decorate --oneline --graph
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95611361-04e32580-0a62-11eb-9fe9-0766f91ecc03.png)
 
+```sh
+$ git checkout master
+$ git merge <nombre de la rama>
 
+```
+
+![imagen](https://user-images.githubusercontent.com/71660964/95611852-b3876600-0a62-11eb-94a2-23b421271f41.png)
 
