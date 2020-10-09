@@ -85,16 +85,37 @@ _Tambien se puede borrar la rama, yo en este caso no lo voy a hacer._ (pero ahí
 ![imagen](https://user-images.githubusercontent.com/71660964/95559953-d68d2800-0a18-11eb-951d-bed521965dc2.png)
 
 
-
-
-
 ## Diferentes situaciones " git merge "
 
 ahora vamos a crear una rama devel2, subimos un archivo y la rama a GitHub
 Primero miraremos dónde estamos posicionados.
 
+```sh
+$ git log --all --decorate --online --graph
+
+```
+Creamos la rama
+
+```sh
+$ git branch -d <nombre de la rama>
+
+```
+
+![imagen](https://user-images.githubusercontent.com/71660964/95610895-57701200-0a61-11eb-963d-2fd4433d2ca1.png)
+
+La subimos a GitHub
+
+```sh
+$ git push origin devel2
+
+```
+![imagen](https://user-images.githubusercontent.com/71660964/95610945-68208800-0a61-11eb-9a67-9786022db801.png)
+
+
+
+![imagen](https://user-images.githubusercontent.com/71660964/95610846-3e676100-0a61-11eb-978f-8a2390a6ccc5.png)
 
 
 
 
-me quedé (pagina 16)
+
