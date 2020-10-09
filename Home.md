@@ -116,6 +116,14 @@ $ git push origin devel2
 ![imagen](https://user-images.githubusercontent.com/71660964/95610846-3e676100-0a61-11eb-978f-8a2390a6ccc5.png)
 
 Añadimos el archivo3 a la rama devel2, realizamos el commit, y lo subimos a GitHub
+Volvemos a mirar donde estamos posicionados.
+
+```sh
+$ git add <nombre archivo>
+$ git commit -m "comentario"
+$ git push origin devel2
+$ git log --all --decorate --oneline --graph
+```
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95611361-04e32580-0a62-11eb-9fe9-0766f91ecc03.png)
 
