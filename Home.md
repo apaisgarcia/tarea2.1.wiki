@@ -69,6 +69,7 @@ Aprovechamos para crear un archivo llamado showing.md y hacerle seguimiento y  c
 Nos posicionamos en master y unimos la rama a master
 
 ```sh
+$ git checkout master
 $ git merge <nombre de la rama>
 
 ```
