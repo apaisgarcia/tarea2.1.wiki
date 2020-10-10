@@ -139,3 +139,19 @@ $ git merge <nombre de la rama>
 ![imagen](https://user-images.githubusercontent.com/71660964/95611852-b3876600-0a62-11eb-94a2-23b421271f41.png)
 ### Creamos ota rama y al realizar merge entramos en conflicto
 
+La subimos a GitHub
+
+![imagen](https://user-images.githubusercontent.com/71660964/95655142-88098780-0b05-11eb-9a70-2ab7307725cf.png)
+
+Observamos donde esta el HEAD y nos posicionamos en la rama creada (devel3)
+
+![imagen](https://user-images.githubusercontent.com/71660964/95655178-c4d57e80-0b05-11eb-83ee-31634f007813.png)
+
+Aquí observamos los archivos 
+
+![imagen](https://user-images.githubusercontent.com/71660964/95655542-7fff1700-0b08-11eb-8755-9f48a5735f31.png)
+![imagen](https://user-images.githubusercontent.com/71660964/95655581-bb014a80-0b08-11eb-9b77-86c620e8f531.png)
+
+Subimos el código a GitHub
+
+![imagen](https://user-images.githubusercontent.com/71660964/95655624-0156a980-0b09-11eb-890c-856ba83aa2ae.png)
