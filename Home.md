@@ -137,4 +137,5 @@ $ git merge <nombre de la rama>
 ```
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95611852-b3876600-0a62-11eb-94a2-23b421271f41.png)
+### Creamos ota rama y al realizar merge entramos en conflicto
 
