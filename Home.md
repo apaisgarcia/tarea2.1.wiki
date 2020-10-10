@@ -155,3 +155,12 @@ Aquí observamos los archivos
 Subimos el código a GitHub
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95655624-0156a980-0b09-11eb-890c-856ba83aa2ae.png)
+
+
+
+Miramos como estan las ramas y la situación
+
+![imagen](https://user-images.githubusercontent.com/71660964/95655817-47f8d380-0b0a-11eb-9cd4-66c2eaff3514.png)
+
+vemos los archivos , sólo quien los creó y la fecha /horasudo ge
+![imagen](https://user-images.githubusercontent.com/71660964/95655809-30b9e600-0b0a-11eb-85bf-c8e58300b570.png)
