@@ -164,3 +164,10 @@ Miramos como estan las ramas y la situación
 
 vemos los archivos , sólo quien los creó y la fecha /horasudo ge
 ![imagen](https://user-images.githubusercontent.com/71660964/95655809-30b9e600-0b0a-11eb-85bf-c8e58300b570.png)
+
+
+![imagen](https://user-images.githubusercontent.com/71660964/95655931-0c123e00-0b0b-11eb-9666-dd8cf2f1b8a9.png)
+
+![imagen](https://user-images.githubusercontent.com/71660964/95656002-8c38a380-0b0b-11eb-86e8-d6a08d2b2c31.png)
+
+![imagen](https://user-images.githubusercontent.com/71660964/95656033-c43fe680-0b0b-11eb-81fc-a6ba7151f058.png)
