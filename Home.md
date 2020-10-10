@@ -86,8 +86,8 @@ _Tambien se puede borrar la rama, yo en este caso no lo voy a hacer._ (pero ahí
 
 
 ## Diferentes situaciones " git merge "
-
-ahora vamos a crear una rama devel2, subimos un archivo y la rama a GitHub
+### Subiendo las ramas y archivos a GitHub
+Ahora vamos a crear una rama devel2, subimos un archivo y la rama a GitHub
 Primero miraremos dónde estamos posicionados.
 
 ```sh
