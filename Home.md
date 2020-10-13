@@ -189,3 +189,10 @@ $ git branch --merged
 Con esto lo que vamos a ver son las ramas creadas en nuestro proyecto, las ramas creadas y nuestro último commit (para eso sirve el <-v>), y las ramas unidas a la master (<merged>)
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95843889-867bd180-0d48-11eb-9c4c-125d54e7c112.png)
+
+ahora creamos una rama y nos posicionamos sobre ella. La nueva rama se llama devel4
+
+```sh
+$ git checkout -b <nombre_nueva_rama>
+
+```
