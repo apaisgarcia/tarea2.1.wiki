@@ -178,6 +178,14 @@ revisamos y hacemos un commit
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95656141-8d1e0500-0b0c-11eb-9ce2-308a13ff5fd7.png)
 
-## Creamos otro confilicto
+Ahora vamos a observar nuestro proyecto desde la terminal
 
-Para ello volvemos a master y creamos un archivo llamado index.md
+```sh
+$ git branch
+$ git branch -v
+$ git branch --merged
+
+```
+Con esto lo que vamos a ver son las ramas creadas en nuestro proyecto, las ramas creadas y nuestro último commit (para eso sirve el <-v>), y las ramas unidas a la master (<merged>)
+
+![imagen](https://user-images.githubusercontent.com/71660964/95843889-867bd180-0d48-11eb-9c4c-125d54e7c112.png)
