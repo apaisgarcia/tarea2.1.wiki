@@ -168,8 +168,16 @@ vemos los archivos , sólo quien los creó y la fecha /horasudo ge
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95655931-0c123e00-0b0b-11eb-9666-dd8cf2f1b8a9.png)
 
+en GitHub nos aparece un aviso, para revisar el archivo
+
 ![imagen](https://user-images.githubusercontent.com/71660964/95656002-8c38a380-0b0b-11eb-86e8-d6a08d2b2c31.png)
+
+revisamos y hacemos un commit
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95656033-c43fe680-0b0b-11eb-81fc-a6ba7151f058.png)
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95656141-8d1e0500-0b0c-11eb-9ce2-308a13ff5fd7.png)
+
+## Creamos otro confilicto
+
+Para ello volvemos a master y creamos un archivo llamado index.md
