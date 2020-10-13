@@ -196,3 +196,6 @@ ahora creamos una rama y nos posicionamos sobre ella. La nueva rama se llama dev
 $ git checkout -b <nombre_nueva_rama>
 
 ```
+![imagen](https://user-images.githubusercontent.com/71660964/95845586-a613f980-0d4a-11eb-91e2-24edfc149380.png)
+
+>
