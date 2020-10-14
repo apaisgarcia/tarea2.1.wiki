@@ -222,3 +222,30 @@ $ git branch -D new_branch
 ```sh
 $ git diff
 ```
+
+```sh
+$ git log --oneline
+$ git dif 23f71bf bdf7dcd
+
+```
+ahora vemos la diferencia entre el mismo archivo . Uno está en master y otro en la rama devel4
+
+![imagen](https://user-images.githubusercontent.com/71660964/95972503-d1621b80-0e12-11eb-95bb-7a6edc9b98b8.png)
+También puedo ve un commit de esta manera
+```sh
+$ git show <número>
+
+```
+![imagen](https://user-images.githubusercontent.com/71660964/95972779-26059680-0e13-11eb-9476-db8d4282e081.png)
+
+Ahora vamos a realizar otro cambio en master del archivo index.html para generar un conflicto
+
+![imagen](https://user-images.githubusercontent.com/71660964/95973174-97dde000-0e13-11eb-93dc-ca20680c3e9b.png)
+![imagen](https://user-images.githubusercontent.com/71660964/95973205-a0361b00-0e13-11eb-8dbb-bb644b50ed2a.png)
+![imagen](https://user-images.githubusercontent.com/71660964/95973311-c3f96100-0e13-11eb-9854-b68d1fc4978a.png)
+Aquí vemos el confilicto-> 
+![imagen](https://user-images.githubusercontent.com/71660964/95973609-2f433300-0e14-11eb-9287-a707232e8cae.png)
+Nos quedamos con el cambio de la rama-> 
+![imagen](https://user-images.githubusercontent.com/71660964/95973685-471ab700-0e14-11eb-9282-99c3d13323a7.png)
+Hacemos un commit y subimos a GitHub
+![imagen](https://user-images.githubusercontent.com/71660964/95973927-919c3380-0e14-11eb-8864-f01b5f7488af.png)
