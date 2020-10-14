@@ -199,3 +199,26 @@ $ git checkout -b <nombre_nueva_rama>
 ![imagen](https://user-images.githubusercontent.com/71660964/95845586-a613f980-0d4a-11eb-91e2-24edfc149380.png)
 
 >
+![imagen](https://user-images.githubusercontent.com/71660964/95970843-b5f61100-0e10-11eb-9a6f-d1636958683a.png)
+
+Copiamos un archivo  y hacemos seguimiento y commit
+
+![imagen](https://user-images.githubusercontent.com/71660964/95970918-cdcd9500-0e10-11eb-8451-abcc89accdc8.png)
+
+con esta instrucción  vemos las ramas que todavía no estan unidas a master 
+```sh
+$ git branch --no-merged
+```
+![imagen](https://user-images.githubusercontent.com/71660964/95971052-fb1a4300-0e10-11eb-9488-280a78691f26.png)
+Ahora borramos la nueva rama, como todavía no la fusionamos no nos sirve <-d> tenemos que utlilizar <-D>
+```sh
+$ git branch -d new_branch
+$ git branch -D new_branch
+```
+![imagen](https://user-images.githubusercontent.com/71660964/95971353-6532e800-0e11-11eb-8d3e-ed87b7aae66e.png)
+
+##Inspeccionando cambios
+
+```sh
+$ git diff
+```
