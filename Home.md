@@ -162,7 +162,7 @@ Miramos como estan las ramas y la situación
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95655817-47f8d380-0b0a-11eb-9cd4-66c2eaff3514.png)
 
-vemos los archivos , sólo quien los creó y la fecha /horasudo ge
+vemos los archivos , sólo quien los creó y la fecha /hora
 ![imagen](https://user-images.githubusercontent.com/71660964/95655809-30b9e600-0b0a-11eb-85bf-c8e58300b570.png)
 
 
@@ -189,7 +189,7 @@ $ git branch --merged
 Con esto lo que vamos a ver son las ramas creadas en nuestro proyecto, las ramas creadas y nuestro último commit (para eso sirve el <-v>), y las ramas unidas a la master (<merged>)
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95843889-867bd180-0d48-11eb-9c4c-125d54e7c112.png)
-
+### Creamos un conflicto y lo solucionamos desde la terminal
 ahora creamos una rama y nos posicionamos sobre ella. La nueva rama se llama devel4
 
 ```sh
@@ -302,10 +302,10 @@ $ git push origin master
 ```
 ![imagen](https://user-images.githubusercontent.com/71660964/95977495-3de01900-0e19-11eb-8a92-a21383477121.png)
 
-Ojo!! Al utilizar .....
+_Ojo!! Al utilizar ....._
 
 ```sh
 $ git revert
 $ git resert
 ```
-reset -> No se debería utilizar en commits que se tengan compartidos de forma pública.
+**reset -> No se debería utilizar en commits que se tengan compartidos de forma pública.**
