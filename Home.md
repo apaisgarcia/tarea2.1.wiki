@@ -249,3 +249,63 @@ Nos quedamos con el cambio de la rama->
 ![imagen](https://user-images.githubusercontent.com/71660964/95973685-471ab700-0e14-11eb-9282-99c3d13323a7.png)
 Hacemos un commit y subimos a GitHub
 ![imagen](https://user-images.githubusercontent.com/71660964/95973927-919c3380-0e14-11eb-8864-f01b5f7488af.png)
+![imagen](https://user-images.githubusercontent.com/71660964/95974083-c7d9b300-0e14-11eb-8c8a-8f23a0f3bdee.png)
+
+Podemos ponernos sobre un commit de la rama master.
+```sh
+$ git checkout <numero>
+
+```
+![imagen](https://user-images.githubusercontent.com/71660964/95974366-2ef76780-0e15-11eb-8e5e-5a5173affd42.png)
+```sh
+$ git branch
+
+```
+![imagen](https://user-images.githubusercontent.com/71660964/95974506-59492500-0e15-11eb-96d4-69a9b9448fdc.png)
+![imagen](https://user-images.githubusercontent.com/71660964/95974639-88f82d00-0e15-11eb-9d1d-1cf2e8e0c981.png)
+
+Ahora vamos a crear una nueva rama de un commit anterior
+```sh
+$ git checkout <numero_commit>
+$ git branch
+$ git checkout -b old_version 
+$ git branch
+```
+![imagen](https://user-images.githubusercontent.com/71660964/95974885-c6f55100-0e15-11eb-9360-4afad8d76463.png)
+Hacemos un cambio en el index.htm en la rama creada anteriormente
+![imagen](https://user-images.githubusercontent.com/71660964/95975617-ae396b00-0e16-11eb-8bcf-62b6746d81f6.png)
+
+Nos quedamos con los cambios 
+![imagen](https://user-images.githubusercontent.com/71660964/95975675-bf827780-0e16-11eb-8ffd-5625fa297086.png)
+Decidimos revertir el cambio, ya que no nos convence -> 
+```sh
+$ git revert <número-commit>
+```
+![imagen](https://user-images.githubusercontent.com/71660964/95976177-7121a880-0e17-11eb-94e9-7d443a894270.png)
+Confirmamos que cancelamos los cambios realizados
+![imagen](https://user-images.githubusercontent.com/71660964/95976280-8c8cb380-0e17-11eb-8872-a4757323d814.png)
+
+Ahora volvemos a un commit anterior, ya que los nuevos cambios no nos gustaron
+```sh
+$ git reset <numero_commit>
+```
+![imagen](https://user-images.githubusercontent.com/71660964/95976757-44ba5c00-0e18-11eb-8998-5c14f7489161.png)
+![imagen](https://user-images.githubusercontent.com/71660964/95976822-569bff00-0e18-11eb-8018-9daa0e6237f3.png)
+Vamos al status para ver como está todo en la actualidad y vemos el archivo index.html
+![imagen](https://user-images.githubusercontent.com/71660964/95977021-9b279a80-0e18-11eb-9a42-52aaa01e4047.png)
+Realizo el commit 
+![imagen](https://user-images.githubusercontent.com/71660964/95977401-26a12b80-0e19-11eb-9580-1b071c729ee0.png)
+Y bajo los cambio desde GitHub y subo los de mi pc
+```sh
+$ git pull origin master
+$ git push origin master
+```
+![imagen](https://user-images.githubusercontent.com/71660964/95977495-3de01900-0e19-11eb-8a92-a21383477121.png)
+
+Ojo!! Al utilizar .....
+
+```sh
+$ git revert
+$ git resert
+```
+reset -> No se debería utilizar en commits que se tengan compartidos de forma pública.
