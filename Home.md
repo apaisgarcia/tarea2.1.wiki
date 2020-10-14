@@ -217,7 +217,7 @@ $ git branch -D new_branch
 ```
 ![imagen](https://user-images.githubusercontent.com/71660964/95971353-6532e800-0e11-11eb-8d3e-ed87b7aae66e.png)
 
-##Inspeccionando cambios
+###  Inspeccionando cambios
 
 ```sh
 $ git diff
