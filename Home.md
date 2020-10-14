@@ -316,4 +316,5 @@ $ git log --all --oneline --decorate --graph
 
 ```
 ![imagen](https://user-images.githubusercontent.com/71660964/95978553-a085e480-0e1a-11eb-80ba-8abfab02ac74.png)
+![imagen](https://user-images.githubusercontent.com/71660964/95978910-1ee28680-0e1b-11eb-9a6c-3f7ba0e54916.png)
 ![imagen](https://user-images.githubusercontent.com/71660964/95978614-b3001e00-0e1a-11eb-974e-0fe37ede8c51.png)
