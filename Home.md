@@ -309,3 +309,11 @@ $ git revert
 $ git resert
 ```
 **reset -> No se debería utilizar en commits que se tengan compartidos de forma pública.**
+ ### Así quedó el proyecto
+```sh
+$ git log --all --oneline --decorate --graph
+
+
+```
+![imagen](https://user-images.githubusercontent.com/71660964/95978553-a085e480-0e1a-11eb-80ba-8abfab02ac74.png)
+![imagen](https://user-images.githubusercontent.com/71660964/95978614-b3001e00-0e1a-11eb-974e-0fe37ede8c51.png)
